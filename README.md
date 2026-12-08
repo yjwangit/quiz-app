@@ -75,7 +75,7 @@ No runtime dependencies and no external APIs.
 
 ## Feedback and notes
 
-- Fixing the randomization test took thought: `Math.random` makes tests flaky, so I injected the random function.
+- Testing the shuffle was tricky because the result is random. I solved it by passing the random function in as a parameter rather than using Math.random, so tests can use a fixed value.
 - I kept the app simple and left out timers, categories and a leaderboard.
 
 ## What I would add with more time
