@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f4f8;
+  color: #1c1f2a;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+#app {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #d9dce6;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 24px;
+}
+
+h1,
+h2 {
+  margin: 0 0 8px;
+}
+.muted {
+  color: #5c6275;
+}
+[data-autofocus]:focus {
+  outline: none;
+}
+
+.toggle {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 16px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+}
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+.primary {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: #fff;
+  font-weight: 600;
+}
+
+.progress-row {
+  display: flex;
+  justify-content: space-between;
+  color: #5c6275;
+  font-size: 0.9rem;
+}
+.progress {
+  height: 8px;
+  background: #d9dce6;
+  border-radius: 99px;
+  margin: 8px 0 20px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: #4f46e5;
+}
+
+.options {
+  display: grid;
+  gap: 10px;
+}
+.option {
+  text-align: left;
+  padding: 12px;
+  border: 2px solid #d9dce6;
+  border-radius: 8px;
+  background: none;
+  color: inherit;
+}
+.option:hover:not(:disabled) {
+  border-color: #4f46e5;
+}
+.option.correct {
+  border-color: #137a3d;
+  background: #e4f6ea;
+}
+.option.incorrect {
+  border-color: #b3261e;
+  background: #fde8e6;
+}
+
+.feedback {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 8px;
+}
+.feedback p {
+  margin: 4px 0 0;
+}
+.is-correct {
+  background: #e4f6ea;
+  color: #137a3d;
+}
+.is-incorrect {
+  background: #fde8e6;
+  color: #b3261e;
+}
+
+.result-score {
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 8px 0;
+}
+
+.review {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.review-item {
+  border: 1px solid #d9dce6;
+  border-radius: 8px;
+  padding: 10px;
+}
+.review-item p {
+  margin: 2px 0;
+}
+.review-question {
+  font-weight: 600;
+}
